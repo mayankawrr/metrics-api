@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
 
-EMAIL = "your-email@example.com"
+EMAIL = "23f1002944@ds.study.iitm.ac.in"
 
 app.add_middleware(
     CORSMiddleware,
